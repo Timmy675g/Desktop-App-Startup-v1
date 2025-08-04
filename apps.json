@@ -1,0 +1,38 @@
+[
+  {
+    "name": "VSCode",
+    "icon": "icons/VSCode.png",
+    "path": "C:/Users/klikg/AppData/Local/Programs/Microsoft VS Code/Code.exe",
+    "type": "exe"
+  },
+  {
+    "name": "Roblox",
+    "icon": "icons/roblox.png",
+    "path": "C:/Users/klikg/AppData/Local/Roblox/Versions/version-80c9aa5082754590/RobloxPlayerBeta.exe",
+    "type": "exe"
+  },
+  {
+    "name": "Spotify",
+    "icon": "icons/spotify.png",
+    "path": "spotify://",
+    "type": "protocol"
+  },
+  {
+    "name": "ChatGPT",
+    "icon": "icons/chatgpt.png",
+    "path": "https://chat.openai.com",
+    "type": "web"
+  },
+  {
+    "name": "YouTube",
+    "icon": "icons/youtube.png",
+    "path": "https://youtube.com",
+    "type": "web"
+  },
+  {
+    "name": "Discord",
+    "icon": "icons/discord.png",
+    "path": "C:/Users/klikg/AppData/Local/Discord/Update.exe",
+    "type": "exe"
+  }
+]
